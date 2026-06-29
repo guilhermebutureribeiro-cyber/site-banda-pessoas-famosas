@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>AluraBooks</title>
+ <link rel="stylesheet" href="reset.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+ <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <header class="cabeçalho">
+ <div class="container">
+ <input type="checkbox" id="menu" class="container__botao">
+ <label for="menu" class="container__rotulo">
+ <span class="cabeçalho__menu-hamburguer container__imagem"></span>
+ </label>
+ <ul class="lista-menu">
+ <li class="lista-menu__titulo">Categorias</li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Anjos</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Boas Pessoas</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Meio termo</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Malvados</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Devil in Person</a>
+ </li>
+ </ul>
+ <img src="img/logo MUSICA AURA.png" width="100" alt="Imagem dos famosos mp3" class="container__imagem">
+ <h1 class="container__titulo"><b class=>"Cantores"</b>Famosos</h1>
+ </div>
+ <ul class="opções">
+ <input type="checkbox" id="opções-menu" class="opções__botão">
+ <label for="opções-menu" class="opções__rotulo">
+ <li class="opções__item">Categorias</li>
+ </label>
+ <ul class="lista-menu">
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Anjos</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Pessoas boas</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Meio termo</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Malvados</a>
+ </li>
+ <li class="lista-menu__item">
+ <a href="#" class="lista-menu__link">Devil in Person</a>
+ </li>
+ </ul>
+ <li class="opções__item"><a href="#" class="opções__link">Os mais perigosos</a></li>
+ <li class="opções__item"><a href="#" class="opções__link">Meus cantores recentes</a></li>
+ </ul>
+ <div class="container">
+ <a href="#"><img src="img/Favoritos.svg" alt="Meus favoritos"
+ class="container__imagem container__imagem-transparente"></a>
+ <a href="#" class="container__link">
+ <img src="img/Compras.svg" alt="Carrinhos de compras" class="container__imagem">
+ <p class="container__texto"></p>
+ </a>
+ <a href="#" class="container__link">
+ <img src="img/Usuario.svg" alt="Meu perfil" class="container__imagem">
+ <p class="container__texto"></p>
+ </a>
+ </div>
+ </header>
+ <section class="banner">
+ <h2 class="banner__titulo">Já sabe por onde começar?</h2>
+ <p class="banner__texto">Encontre em nossas estantes o seu novo cantor favorito!</p>
+ <input type="search" class="banner__pesquisa" placeholder="Qual será seu próximo idolo?">
+ </section>
+ <section class="carrossel">
+ <h2 class="carrossel__titulo">Cantores principais</h2>
+ <!-- Slider main container -->
+ <div class="carrossel__container">
+ <div class="swiper">
+ <!-- Additional required wrapper -->
+ <!-- If we need pagination -->
+ <div class="swiper-pagination"></div>
+ <div class="swiper-wrapper">
+ <!-- Slides -->
+ <div class="swiper-slide"><img src="img/p.diddy.jfif" width="300" height="375"
+ alt="Cantor P.Diddy, famoso por suas musicas."></div>
+ <div class="swiper-slide"><img src="img/justin bieber.jfif" width="300" height="375"
+ alt="Famoso por ser 'amigo' de P.Diddy"></div>
+ <div class="swiper-slide"><img src="img/kut cobain katchau.jfif" width="310" height="375"
+ alt="Cantora, gosta de avião"></div>
+ <div class="swiper-slide"><img src="img/d4vd.jpg" width="300" height="375"
+ alt="Gosta do porta mala e de menor de idade"></div>
+ <div class="swiper-slide"><img src="img/drkae iceman.jfif" width="350" height="375"
+ alt="drake gelado, frio, aura."></div>
+ <div class="swiper-slide"><img src="img/skilla 67.jpg" width="350" height="375"
+ class="descrição__titulo-livro"> lenda, criou o meme 67 (musica)</div>
+ </div>
+ </div>
+ <!-- If we need navigation buttons -->
+ <div class="swiper-button-prev"></div>
+ <div class="swiper-button-next"></div>
+ </div>
+ <div class="card">
+ <!-- 1º linha -->
+ <div class="card__descrição">
+ <!-- 1º coluna -->
+ <div class="descrição">
+ <h3 class="descrição__titulo">Outros cantores que você talvez conheça...</h3>
+ <h2 class="descrição__titulo-livro">Michael Jackson</h2> <img src="img/michael jackson zumbi.jfif" width="300">
+ <h2 class="descrição__titulo-livro" >Acusado de pedofilia</h1>
+ <h2 class="descrição__titulo-livro">Mc Ryan</h2> <img src="img/mc ryan.webp" width="300">
+ <h2 class="descrição__titulo-livro">Lavagem de dinheiro</h1>
+ <h2 class="descrição__titulo-livro">Nickk Sixx</h2> <img src="img/nickk sixx.webp" width="300"> 
+ <h2 class="descrição__titulo-livro">"Morreu" por Overdose</h1>
+ <p class="descrição__texto"></p>
+ </div>
+ <!-- 2º coluna -->
+ <img src="img/Angular.svg" class="descrição__imagem">
+ </div>
+ <!-- 2º linha -->
+ <div class="card__botões">
+ <!-- 1º coluna -->
+ <ul class="botões">
+ <li class="botões__item"><img src="img/Favoritos.svg" alt="Favoritar livro"></li>
+ <li class="botões__item"><img src="img/Compras.svg" alt="Adicionar no carrinho de compras"></li>
+ </ul>
+ <!-- 2º coluna -->
+ <a href="#" class="botões__ancora">Saiba mais</a>
+ </div>
+ </div>
+ </div>
+ </section>
+ <section class="carrossel">
+ <h2 class="carrossel__titulo">Mais escutados</h2>
+ <!-- Slider main container -->
+ <div class="carrossel__container">
+ <div class="swiper">
+ <!-- Additional required wrapper -->
+ <!-- If we need pagination -->
+ <div class="swiper-pagination"></div>
+ <div class="swiper-wrapper">
+ <!-- Slides -->
+ <div class="swiper-slide"><img src="img/drkae iceman.jfif" width="400" height="400"
+ alt="Livro sobre apache kafka e spring boot da alura books"></div>
+ <div class="swiper-slide"><img src="img/kut cobain katchau.jfif" width="500" height="400"
+ alt="Livro sobre liderança em design da alura books"></div>
+ <div class="swiper-slide"><img src="img/marilia mendonça.webp" width="300" height="400"
+ alt="Livro sobre javascript assertivo da alurabooks"></div>
+ </div>
+ <!-- If we need navigation buttons -->
+ </div>
+ <div class="card">
+ <!-- 1º linha -->
+ <div class="card__descrição">
+ <!-- 1º coluna -->
+ <div class="descrição">
+ <img src="img/Estrelinhas.svg" alt="Avaliação 1 estrela">
+ <h3 class="descrição__titulo">Autora do Mês</h3>
+ <h2 class="descrição__titulo-livro">Dr. Guilherme B.</h2>
+ <p class="descrição__texto">Criador do site, formado em DS na UEL.
+ </p>
+ </div>
+ <!-- 2º coluna -->
+ <img src="img/Escritora.svg" class="descrição__imagem">
+ </div>
+ <!-- 2º linha -->
+ <div class="card__botões">
+ <!-- 1º coluna -->
+ <ul class="botões">
+ </ul>
+ <!-- 2º coluna -->
+ <a href="#" class="botões__ancora">Saiba mais</a>
+ </div>
+ </div>
+ </div>
+ </section>
+ <section class="tópicos">
+ <h2 class="tópicos__titulo">TÓPICOS VISITADOS RECENTEMENTE</h2>
+ <ul class="tópicos__lista">
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">É verdade esse site?</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">Michael Jackson semi-nu</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">porque P.Diddy foi preso?</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">Marilia mendonça</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">Cantores mais famoso da historia</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">Justin Bieber Criança</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">67</a>
+ </li>
+ <li class="tópicos__item">
+ <a href="#" class="tópicos__link">69</a>
+ </li>
+ </ul>
+ </section>
+ <section class="contato">
+ <div class="contato__descrição">
+ <h2 class="contato__titulo">Fique por dentro das novidades!</h2>
+ <p class="contato__texto">Atualizações sobres cantores e outros.</p>
+ </div>
+ <input type="email" placeholder="Cadastre seu e-mail" class="contato__email">
+ </section>
+ <hr />
+ <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+ <script>
+ const swiper = new Swiper('.swiper', {
+ spaceBetween: 10,
+ slidesPerView: 3,
+ pagination: {
+ el: '.swiper-pagination',
+ type: 'bullets',
+ },
+ });
+ </script>
+</body>
+</html>
